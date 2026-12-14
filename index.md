@@ -16,7 +16,7 @@ Studio für professionelle Video-Produktionen und Livestreams. Bilder, Videos od
 
 360°-Rundgang: https://medienmacher-dhbw-mannheim.de/rundgang/emil/
 
-### Greenscreen – Produktionsstudio für Foto und Video
+### 3D-Studio – Produktionsstudio für Foto und Video
 
 Raum und Technik für Foto- und Videoprojekte vor beliebigen virtuellen Hintergründen, etwa Fernsehstudio, Klassenzimmer oder Strand.
 
