@@ -392,7 +392,8 @@ html{scroll-behavior:smooth;}
 .hero-slide-controls .hero-dot{position:relative;}
 .hero-slide-controls .hero-dot::after{content:"";position:absolute;inset:-14px;}
 @media (max-width:760px){
- .info-band-oben .info-symbol{display:none!important;}
+ .info-band-oben{flex-direction:column-reverse!important;align-items:flex-start!important;gap:6px!important;}
+ .info-band-oben .info-symbol{font-size:64px!important;}
  .info-band-oben{padding:20px!important;}
  .lab-tabs{display:grid!important;grid-template-columns:repeat(6,1fr)!important;gap:8px!important;}
  .lab-tabs .lab-tab{grid-column:span 2;font-size:16px!important;padding:14px 2px!important;white-space:nowrap;letter-spacing:-.02em;}
@@ -418,6 +419,7 @@ html{scroll-behavior:smooth;}
 @media (min-width:900px){.lab-panel .image-wrap{aspect-ratio:21/9!important;}}
 .info-band-oben{margin:22px 0 22px!important;}
 .info-band-oben h2{font-size:clamp(24px,2.6vw,32px)!important;margin-bottom:8px!important;}
+.info-band-oben .info-symbol{font-size:clamp(56px,7vw,96px)!important;font-weight:800!important;line-height:1;letter-spacing:-.03em;color:#c62828!important;}
 .info-band-oben p{font-size:clamp(17px,1.6vw,20px)!important;}
 .projektzeile{margin-top:1.4em!important;}
 .section-head h2{font-size:clamp(28px,3.2vw,40px)!important;}
@@ -430,7 +432,7 @@ html{scroll-behavior:smooth;}
 <section class="hero">
 <div class="hero-copy">
 <h1 class="hero-titel">Profitiere von modernster Digital- und Medientechnik bei uns an der DHBW Mannheim</h1>
-<p>Unseren dualen Unternehmenspartnern und deren Studierenden stehen zahlreiche Digital- und Medienlabore zur Verfügung. Kreative Lösungen für Marketing, Vertrieb, Social Media, Online-Vertrieb, Messen und Kongresse wurden hier schon zum Leben erweckt. Das kannst Du auch haben: <a href="/kontakt.html">Kontakt aufnehmen</a>.</p>
+<p>Unseren dualen Unternehmenspartnern und deren Studierenden stehen zahlreiche Digital- und Medienlabore zur Verfügung. Kreative Lösungen für Marketing, Vertrieb, Social Media, Online-Vertrieb, Messen und Kongresse wurden hier schon zum Leben erweckt. Das kannst Du auch haben.</p>
 <p class="hero-aktionen"><a class="btn-haupt" href="#labore">Labore ansehen</a><a class="btn-neben" href="/kontakt.html">Kontakt aufnehmen</a></p>
 <p class="projektzeile"><strong>Ein Projekt der Studienrichtung Digitale Medien – Medienmanagement und Kommunikation (MMK), mit freundlicher Unterstützung des Studiengangs Messe-, Kongress- und Eventmanagement (MKE), beide an der DHBW Mannheim.</strong></p>
 </div>
@@ -472,7 +474,7 @@ html{scroll-behavior:smooth;}
 <div class="info-band info-band-oben">
 <div>
 <h2>Bist Du bereit für einen 360-Grad-Rundgang?</h2>
-<p><strong>Klicke auf einen der Raumnamen, um den Rundgang zu starten!</strong></p>
+<p><strong>Wähle einen Raum und starte den Rundgang!</strong></p>
 </div>
 <div aria-hidden="true" class="info-symbol">360°</div>
 </div>
