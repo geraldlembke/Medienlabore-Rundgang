@@ -550,6 +550,9 @@ body.poddi-modal-open { overflow: hidden; }
       });
     }
 
+    // Beim Laden gleich das erste Labor mit Vorschau zeigen
+    if (!tabs.some(function (t) { return t.getAttribute('aria-selected') === 'true'; })) { activateTab(tabs[0]); }
+
     // Direkte Handler auf jedem Tab sind auf Touch-Geräten besonders zuverlässig.
     tabs.forEach(function (tab) {
       tab.setAttribute('tabindex', tab.getAttribute('aria-selected') === 'true' ? '0' : '-1');
