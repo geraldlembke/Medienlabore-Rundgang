@@ -1,18 +1,8 @@
-
 [build]
   command = """
     set -e
-    mkdir -p public/tours/gina public/tours/emil public/tours/maclab public/tours/greenscreen public/tours/poddi
+    mkdir -p public
     cp Medienlabore.html public/index.html
-    unzip -oq GINA-Rundgang.zip -d public/tours/gina
-    unzip -oq EMIL-Rundgang.zip -d public/tours/emil
-    unzip -oq MacLab-Rundgang.zip -d public/tours/maclab
-    unzip -oq Greenscreen-Rundgang.zip -d public/tours/greenscreen
-    unzip -oq Poddi-Rundgang.zip -d public/tours/poddi
-    sed -i 's|https://medienlaborgina.netlify.app/|/tours/gina/app-files/|g' public/index.html
-    sed -i 's|https://medienlaboremil.netlify.app/|/tours/emil/app-files/|g' public/index.html
-    sed -i 's|https://medienlabormaclab.netlify.app/|/tours/maclab/app-files/|g' public/index.html
-    sed -i 's|https://medienlaborgreenscreen.netlify.app/|/tours/greenscreen/app-files/|g' public/index.html
-    sed -i 's|https://medienlaborpoddi.netlify.app/|/tours/poddi/app-files/|g' public/index.html
+    cp -r img rundgang robots.txt sitemap.xml llms.txt index.md impressum.html kontakt.html ueber.html public/
   """
   publish = "public"

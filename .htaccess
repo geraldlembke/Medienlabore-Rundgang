@@ -1,0 +1,29 @@
+# Startseite: optimierte Fassung des Medienlabore-Rundgangs
+DirectoryIndex index.html Medienlabore.html
+
+RewriteEngine On
+# Alte Adressen auf die Startseite umleiten
+RewriteRule ^(Medienlabore|index-neu)\.html$ / [R=301,L]
+
+# KI-Agenten, die Markdown verlangen, bekommen die Markdown-Fassung
+RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+RewriteRule ^(index\.html)?$ /index.md [L]
+
+<IfModule mod_mime.c>
+  AddType "text/markdown; charset=utf-8" .md
+  AddType "text/plain; charset=utf-8" .txt
+</IfModule>
+
+<IfModule mod_headers.c>
+  # Hinweis auf Markdown-Fassung und KI-Kurzfassung (RFC 8288)
+  Header always set Link '</index.md>; rel="alternate"; type="text/markdown", </llms.txt>; rel="describedby"; type="text/plain"' "expr=%{REQUEST_URI} =~ m#^/(index\.(html|md))?$#"
+  Header merge Vary Accept "expr=%{REQUEST_URI} =~ m#^/(index\.(html|md))?$#"
+</IfModule>
+
+# Bilder lange im Browser zwischenspeichern
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 1 month"
+  ExpiresByType text/html "access plus 0 seconds"
+</IfModule>

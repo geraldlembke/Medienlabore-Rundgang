@@ -1,0 +1,7 @@
+# Alle Suchmaschinen und KI-Dienste dürfen die Seite lesen.
+# Content-Signal: Suche und KI-Antworten ja, KI-Training nein.
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+
+Sitemap: https://medienmacher-dhbw-mannheim.de/sitemap.xml
