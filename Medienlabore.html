@@ -376,6 +376,17 @@ body.poddi-modal-open { overflow: hidden; }
     .lab-panel[hidden] { display: none !important; }
     .lab-tabs .lab-tab { position: relative; z-index: 6; pointer-events: auto; }
 </style>
+<style>
+/* Handy: Rundgang randlos über den ganzen Bildschirm */
+@media (max-width: 760px), (max-height: 500px) {
+  .poddi-modal { padding: 0 !important; background: #000; }
+  .poddi-modal__dialog { width: 100vw !important; height: 100vh !important; height: 100dvh !important; border-radius: 0 !important; box-shadow: none !important; background: #000; }
+  .poddi-modal__bar { position: absolute; right: calc(12px + env(safe-area-inset-right)); bottom: calc(14px + env(safe-area-inset-bottom)); z-index: 3; min-height: 0; padding: 0 !important; border: 0; background: none; }
+  .poddi-modal__bar > :not(.poddi-modal__actions), .poddi-modal__open { display: none !important; }
+  .poddi-modal__close { width: 46px; height: 46px; border-radius: 50% !important; padding: 0 !important; color: #fff !important; background: rgba(0,0,0,.6) !important; font-size: 24px !important; box-shadow: 0 2px 10px rgba(0,0,0,.4); }
+  .poddi-modal__frame { height: 100%; }
+}
+</style>
 </head>
 <body>
 <main>
@@ -814,6 +825,26 @@ new MutationObserver(load).observe(m,{attributes:true,attributeFilter:['hidden']
 <script>
 (function(){function v(){["/rundgang/vendor/marzipano.js","/rundgang/rundgang.js","/rundgang/style.css"].forEach(function(u){var l=document.createElement("link");l.rel="prefetch";l.href=u;document.head.appendChild(l);});}
 window.addEventListener("load",function(){(window.requestIdleCallback||function(c){setTimeout(c,1500);})(v);});})();
+</script>
+<script>
+/* Handy: beim Öffnen echtes Vollbild ohne Browserleisten, wo das Gerät es erlaubt (Android). iPhone zeigt randlos im Fenster. */
+(function(){
+  var klein=window.matchMedia('(max-width: 760px), (max-height: 500px)');
+  document.addEventListener('click',function(e){
+    var link=e.target.closest&&e.target.closest('[data-gina-popup],[data-emil-popup],[data-poddi-popup],[data-mclab-popup],[data-gruenlicht-popup]');
+    if(!link||!klein.matches) return;
+    setTimeout(function(){
+      var m=document.querySelector('.poddi-modal:not([hidden])');
+      var f=m&&(m.requestFullscreen||m.webkitRequestFullscreen);
+      if(f){ try{ var r=f.call(m,{navigationUI:'hide'}); if(r&&r.catch) r.catch(function(){}); }catch(err){} }
+    },0);
+  },true);
+  // Wird das Fenster geschlossen, auch das Vollbild beenden
+  new MutationObserver(function(){
+    var fs=document.fullscreenElement||document.webkitFullscreenElement;
+    if(fs&&fs.hidden){ (document.exitFullscreen||document.webkitExitFullscreen).call(document); }
+  }).observe(document.body,{subtree:true,attributes:true,attributeFilter:['hidden']});
+})();
 </script>
 </body>
 </html>

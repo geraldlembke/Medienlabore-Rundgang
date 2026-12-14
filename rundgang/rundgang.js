@@ -443,6 +443,23 @@
     start(function() { weiter(); weiter(); weiter(); });
   }
 
+  // Auf Touch-Geräten die Leisten nach 3 Sekunden ausblenden, damit das Bild den ganzen Schirm füllt
+  if (window.matchMedia && matchMedia('(pointer: coarse)').matches) {
+    var ruheTimer;
+    var ruhe = function() {
+      clearTimeout(ruheTimer);
+      ruheTimer = setTimeout(function() {
+        if (!sceneListElement.classList.contains('enabled')) { document.body.classList.add('ruhig'); }
+      }, 3000);
+    };
+    panoElement.addEventListener('touchstart', function() {
+      if (document.body.classList.contains('ruhig')) { document.body.classList.remove('ruhig'); }
+      ruhe();
+    }, { passive: true });
+    document.addEventListener('touchend', ruhe, { passive: true });
+    ruhe();
+  }
+
   switchScene(scenes[0]);
 
 })();
