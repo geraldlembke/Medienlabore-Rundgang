@@ -12,6 +12,7 @@ RewriteRule ^(index\.html)?$ /index.md [L]
 <IfModule mod_mime.c>
   AddType "text/markdown; charset=utf-8" .md
   AddType "text/plain; charset=utf-8" .txt
+  AddType "text/vtt; charset=utf-8" .vtt
 </IfModule>
 
 <IfModule mod_headers.c>
