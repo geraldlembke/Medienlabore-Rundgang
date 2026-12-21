@@ -426,6 +426,12 @@ html{scroll-behavior:smooth;}
 .section-head h2{font-size:clamp(28px,3.2vw,40px)!important;}
 .section-head p{font-size:clamp(17px,1.6vw,20px)!important;}
 .hero-titel{font-size:clamp(30px,4.2vw,54px)!important;line-height:1.08!important;}
+.lembke-zitat{display:flex;align-items:flex-start;gap:22px;margin:26px 0 8px;}
+.lembke-zitat img{flex:0 0 auto;width:120px;height:120px;border-radius:50%;object-fit:cover;box-shadow:0 4px 14px rgba(0,0,0,.12);}
+.lembke-zitat blockquote{margin:0;padding:2px 0 2px 18px;border-left:4px solid #c62828;}
+.lembke-zitat blockquote p{margin:0;font-style:italic;}
+.lembke-zitat figcaption{margin-top:10px;font-size:14px;font-style:normal;font-weight:700;color:#512020;}
+@media (max-width:560px){.lembke-zitat{flex-direction:column;gap:14px;}.lembke-zitat img{width:96px;height:96px;}}
 </style>
 </head>
 <body>
@@ -433,7 +439,11 @@ html{scroll-behavior:smooth;}
 <section class="hero">
 <div class="hero-copy">
 <h1 class="hero-titel">Profitiere von modernster Digital- und Medientechnik an der DHBW Mannheim</h1>
-<p>Unseren dualen Unternehmenspartnern und deren Studierenden stehen zahlreiche Digital- und Medienlabore zur Verfügung. Kreative Lösungen für Marketing, Vertrieb, Social Media, Online-Vertrieb, Messen und Kongresse wurden hier schon zum Leben erweckt. Das kannst Du auch haben.</p>
+<figure class="lembke-zitat">
+<img src="img/gerald-lembke.webp" alt="Porträt von Prof. Dr. Gerald Lembke" width="160" height="160" decoding="async">
+<blockquote><p>„Meine Studierenden der Digitalen Medien lernen projekt- und handlungsorientiert in den Digital- und Medienlaboren unserer Hochschule, der DHBW in Mannheim. Kreative Konzepte und Umsetzungen für digitale Kommunikation, Marketing, Vertrieb, Social Media und Online-Vertrieb sowie für digitale Veranstaltungen werden hier jedes Semester zum Leben erweckt.“</p>
+<figcaption>Prof. Dr. Gerald Lembke, Studiengangsleiter Digitale Medien – Medienmanagement und Kommunikation</figcaption></blockquote>
+</figure>
 <p class="hero-aktionen"><a class="btn-haupt" href="#labore">360°-Rundgang starten</a><a class="btn-neben" href="/kontakt.html">Kontakt aufnehmen</a></p>
 <p class="projektzeile"><strong>Ein Projekt der Studienrichtung Digitale Medien – Medienmanagement und Kommunikation (MMK), mit freundlicher Unterstützung des Studiengangs Messe-, Kongress- und Eventmanagement (MKE), beide an der DHBW Mannheim.</strong></p>
 </div>
