@@ -1,6 +1,6 @@
 # Die Medienlabore der DHBW Mannheim
 
-Interaktive 360-Grad-Rundgänge durch fünf Medienlabore der DHBW Mannheim (Coblitzallee 1-9, 68163 Mannheim). Studierende und ihre dualen Partner können die Räume und ihre Ausstattung vorab erkunden. Ein Studierendenprojekt von MMK26 (Daniel Bogovoj und Anna Maria Lorenz). Ein Projekt der Studienrichtung Digitale Medien – Medienmanagement und Kommunikation (MMK), mit freundlicher Unterstützung des Studiengangs Messe-, Kongress- und Eventmanagement (MKE), beide an der DHBW Mannheim.
+Interaktive 360-Grad-Rundgänge durch fünf Medienlabore der DHBW Mannheim (Coblitzallee 1-9, 68163 Mannheim). Studierende und ihre dualen Partner können die Räume und ihre Ausstattung vorab erkunden. Ein Studierendenprojekt von MMK26 (Daniel Bogovoj und Anna Maria Lorenz). Diese Homepage ist das Ergebnis eines Lernprojektes (Studienrichtung Digitale Medien – Medienmanagement und Kommunikation (MMK), DHBW Mannheim).
 
 ## Die fünf Medienlabore
 
